@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ทริปปากเซ 28-30 สิงหาคม 2026</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Prompt', sans-serif; }
+        /* Hide scrollbar for chrome, safari and opera */
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        /* Hide scrollbar for IE, Edge and Firefox */
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased min-h-screen">
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-teal-700 to-emerald-800 text-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-5xl mx-auto px-4 py-4 flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div>
+                <h1 class="text-xl sm:text-2xl font-bold flex items-center gap-2">
+                    🇱🇦 ทริปปากเซ สปป.ลาว
+                </h1>
+                <p class="text-teal-200 text-xs sm:text-sm">28 - 30 สิงหาคม 2026 (3 วัน 2 คืน)</p>
+            </div>
+            <div class="flex gap-2 bg-teal-900/50 px-3 py-1.5 rounded-full text-xs sm:text-sm border border-teal-600/30">
+                <span>👥 6 สมาชิก</span>
+                <span>•</span>
+                <span>✈️ Thai Lion Air</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Tabs -->
+    <nav class="bg-white shadow-sm border-b border-slate-200 sticky top-[65px] sm:top-[73px] z-40">
+        <div class="max-w-5xl mx-auto px-4 flex overflow-x-auto gap-2 sm:gap-6 py-2 no-scrollbar">
+            <button onclick="switchTab('overview')" id="btn-overview" class="tab-btn px-4 py-2 font-medium text-sm rounded-lg transition-all whitespace-nowrap bg-teal-600 text-white shadow-sm">ภาพรวมทริป</button>
+            <button onclick="switchTab('itinerary')" id="btn-itinerary" class="tab-btn px-4 py-2 font-medium text-sm rounded-lg transition-all whitespace-nowrap text-slate-600 hover:bg-slate-100">แผนการเดินทาง</button>
+            <button onclick="switchTab('budget')" id="btn-budget" class="tab-btn px-4 py-2 font-medium text-sm rounded-lg transition-all whitespace-nowrap text-slate-600 hover:bg-slate-100">ค่าใช้จ่าย & งบประมาณ</button>
+            <button onclick="switchTab('members')" id="btn-members" class="tab-btn px-4 py-2 font-medium text-sm rounded-lg transition-all whitespace-nowrap text-slate-600 hover:bg-slate-100">สมาชิก & เที่ยวบิน</button>
+            <button onclick="switchTab('documents')" id="btn-documents" class="tab-btn px-4 py-2 font-medium text-sm rounded-lg transition-all whitespace-nowrap text-slate-600 hover:bg-slate-100">📄 เอกสารที่ต้องใช้</button>
+            <button onclick="switchTab('tips')" id="btn-tips" class="tab-btn px-4 py-2 font-medium text-sm rounded-lg transition-all whitespace-nowrap text-slate-600 hover:bg-slate-100">การเตรียมตัว & ภาษาลาว</button>
+        </div>
+    </nav>
+
+    <!-- Main Content Container -->
+    <main class="max-w-5xl mx-auto px-4 py-6">
+
+        <!-- TAB 1: OVERVIEW -->
+        <section id="tab-overview" class="space-y-6">
+            <div class="bg-gradient-to-br from-teal-800 to-emerald-900 text-white rounded-2xl p-6 sm:p-8 shadow-md relative overflow-hidden">
+                <div class="relative z-10">
+                    <span class="bg-teal-600 text-teal-100 text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider">Green Season 🌿</span>
+                    <h2 class="text-2xl sm:text-3xl font-bold mt-3">สูดอากาศบริสุทธิ์ที่ปากเซ & ที่ราบสูงโบลาเวน</h2>
+                    <p class="text-teal-100 mt-2 text-sm sm:text-base leading-relaxed max-w-2xl">
+                        ทริปพักผ่อน 3 วัน 2 คืน เดินทางช่วงปลายเดือนสิงหาคม ซึ่งเป็นช่วงที่น้ำตกสวยงามและอุดมสมบูรณ์ที่สุด พร้อมรถตู้ส่วนตัวตลอดการเดินทางและที่พักใจกลางเมือง
+                    </p>
+                    <div class="mt-6 flex flex-wrap gap-4 text-xs sm:text-sm">
+                        <div class="bg-white/10 px-4 py-2 rounded-xl backdrop-blur-sm border border-white/10 flex items-center gap-2">
+                            <span>🏨 <b>ที่พัก:</b> Pakse Hotel & Restaurant</span>
+                            <a href="https://maps.google.com/?cid=2691469813599317642" target="_blank" class="bg-teal-600 hover:bg-teal-500 text-white px-2.5 py-1 rounded-lg text-xs font-medium transition-all shadow-xs flex items-center gap-1">📍 แผนที่</a>
+                        </div>
+                        <div class="bg-white/10 px-4 py-2 rounded-xl backdrop-blur-sm border border-white/10">
+                            💰 <b>งบเฉลี่ย:</b> ~6,130 บาท / คน
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Info Cards Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div class="bg-white p-5 rounded-2xl shadow-xs border border-slate-200">
+                    <div class="text-teal-600 font-bold text-lg mb-1">✈️ ขาไป (28 ส.ค. 2026)</div>
+                    <p class="text-sm text-slate-600">SL 0620 | ดอนเมือง (DMK) 07:30 ➔ อุบลฯ (UBP) 08:40</p>
+                </div>
+                <div class="bg-white p-5 rounded-2xl shadow-xs border border-slate-200">
+                    <div class="text-teal-600 font-bold text-lg mb-1">✈️ ขากลับ (30 ส.ค. 2026)</div>
+                    <p class="text-sm text-slate-600">SL 629 | อุบลฯ (UBP) 16:30 ➔ ดอนเมือง (DMK) 17:40</p>
+                </div>
+                <div class="bg-white p-5 rounded-2xl shadow-xs border border-slate-200">
+                    <div class="text-teal-600 font-bold text-lg mb-1">💵 อัตราแลกเปลี่ยน</div>
+                    <p class="text-sm text-slate-600">1 บาท ≈ 680 กีบ (LAK) / แนะนำพกเงินบาทและแบงค์ย่อย</p>
+                </div>
+            </div>
+
+            <!-- Laos Country / Geography Info -->
+            <div class="bg-white p-6 rounded-2xl shadow-xs border border-slate-200 space-y-5">
+                <h3 class="font-bold text-slate-800 text-lg flex items-center gap-2">
+                    <span>🌏</span> รู้จักประเทศลาวก่อนเดินทาง
+                </h3>
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+                    <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
+                        <div class="text-xs text-slate-500">เมืองหลวง</div>
+                        <div class="font-semibold text-slate-800 text-sm mt-0.5">เวียงจันทน์ (Vientiane)</div>
+                    </div>
+                    <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
+                        <div class="text-xs text-slate-500">ประชากร</div>
+                        <div class="font-semibold text-slate-800 text-sm mt-0.5">~7.97 ล้านคน</div>
+                    </div>
+                    <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
+                        <div class="text-xs text-slate-500">จำนวนแขวง (จังหวัด)</div>
+                        <div class="font-semibold text-slate-800 text-sm mt-0.5">18 แขวง + 1 นครหลวง</div>
+                    </div>
+                    <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
+                        <div class="text-xs text-slate-500">พรมแดนติดกับ</div>
+                        <div class="font-semibold text-slate-800 text-sm mt-0.5">จีน, เวียดนาม, กัมพูชา, ไทย, เมียนมา</div>
+                    </div>
+                    <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
+                        <div class="text-xs text-slate-500">ชายแดนติดไทย</div>
+                        <div class="font-semibold text-slate-800 text-sm mt-0.5">~1,845 กม. (ยาวที่สุด)</div>
+                    </div>
+                    <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
+                        <div class="text-xs text-slate-500">ฤดูกาล</div>
+                        <div class="font-semibold text-slate-800 text-sm mt-0.5">ร้อน/ฝน/หนาว 3 ฤดู</div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm text-slate-600">
+                    <div class="p-3 bg-teal-50/50 rounded-xl border border-teal-100">
+                        <div class="font-semibold text-teal-800 mb-1">🧭 ทิศทางเพื่อนบ้าน</div>
+                        <p>ลาวเป็นประเทศเดียวในเอเชียตะวันออกเฉียงใต้ที่ไม่มีทางออกทะเล (Landlocked) — ทิศเหนือติดจีน, ทิศตะวันออก/ตะวันออกเฉียงเหนือติดเวียดนาม, ทิศใต้ติดกัมพูชา, ทิศตะวันตกติดไทย (ยาวที่สุด ส่วนใหญ่ตามแนวแม่น้ำโขง) และทิศตะวันตกเฉียงเหนือติดเมียนมา ทริปนี้เข้าทาง <b>แขวงจำปาสัก</b> ทางใต้สุดของประเทศ ซึ่งติดชายแดนไทย (อุบลราชธานี) และกัมพูชา</p>
+                    </div>
+                    <div class="p-3 bg-teal-50/50 rounded-xl border border-teal-100">
+                        <div class="font-semibold text-teal-800 mb-1">✨ จุดเด่นประจำประเทศ</div>
+                        <p><b>พระธาตุหลวง</b> สัญลักษณ์ประจำชาติ, <b>หลวงพระบาง</b> เมืองมรดกโลก UNESCO, <b>ทุ่งไหหิน</b>, สายน้ำ <b>แม่โขง</b> ที่หล่อเลี้ยงทั้งประเทศ และ <b>กาแฟที่ราบสูงโบลาเวน</b> ที่กำลังจะได้ชิมในทริปนี้</p>
+                    </div>
+                </div>
+                <div class="p-3 bg-slate-50 rounded-xl border border-slate-200 text-sm text-slate-600">
+                    <div class="font-semibold text-slate-800 mb-1">🙏 วัฒนธรรมประจำชาติ</div>
+                    <p>คนลาวส่วนใหญ่นับถือ <b>พุทธศาสนาเถรวาท</b> ทักทายด้วยการยกมือไหว้พร้อมคำว่า "สะบายดี" มีพิธี <b>บายศรีสู่ขวัญ (Baci)</b> ผูกข้อมือให้พรตามความเชื่อดั้งเดิม และที่หลวงพระบางมีประเพณี <b>ตักบาตรข้าวเหนียว</b> ยามเช้าอันเลื่องชื่อ ภาษาลาวใกล้เคียงกับภาษาอีสานของไทยมาก คนไทยฟังและสื่อสารเบื้องต้นได้ไม่ยาก</p>
+                </div>
+            </div>
+
+            <!-- Nearby Spots & Local Info -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- 1. ร้านอาหาร ร้านสะดวกซื้อ และเครื่องดื่มใกล้ที่พัก -->
+                <div class="bg-white p-6 rounded-2xl shadow-xs border border-slate-200 space-y-4">
+                    <h3 class="font-bold text-slate-800 text-lg flex items-center gap-2">
+                        <span>🍜</span> พิกัดใกล้ที่พัก (Pakse Hotel)
+                    </h3>
+                    <div class="space-y-3 text-sm text-slate-600">
+                        <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
+                            <div class="font-semibold text-teal-700">☕ ร้านเครื่องดื่ม & คาเฟ่ใกล้เคียง</div>
+                            <p class="mt-1"><b>Le Panorama Rooftop:</b> อยู่บนดาดฟ้าที่พัก วิวแม่น้ำโขงยามเย็น / <b>Sip Coffee & Bakery:</b> คาเฟ่กาแฟลาวแท้ เดินเท้าจากโรงแรมเพียง 3-5 นาที</p>
+                        </div>
+                        <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
+                            <div class="font-semibold text-teal-700">🍲 ร้านอาหารท้องถิ่นขึ้นชื่อ</div>
+                            <p class="mt-1"><b>ร้านเรณู / ร้านแหนมเนืองป้าปุ๊ย:</b> เมนูอาหารเวียดนามและอาหารลาวพื้นเมือง รสชาติดั้งเดิม เดินทางสะดวกจากโรงแรม</p>
+                        </div>
+                        <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
+                            <div class="font-semibold text-teal-700">🛒 ร้านสะดวกซื้อ & มินิมาร์ท</div>
+                            <p class="mt-1">มีร้านค้าท้องถิ่นและมินิมาร์ทใกล้โรงแรมสำหรับซื้อน้ำดื่ม ขนม และของใช้จิปาถะ เปิดบริการช่วงเช้าถึงค่ำ</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. ของฝากแนะนำ & วัฒนธรรมท้องถิ่น -->
+                <div class="bg-white p-6 rounded-2xl shadow-xs border border-slate-200 space-y-4">
+                    <h3 class="font-bold text-slate-800 text-lg flex items-center gap-2">
+                        <span>🎁</span> ของฝากแนะนำ & 🛕 วัฒนธรรม
+                    </h3>
+                    <div class="space-y-3 text-sm text-slate-600">
+                        <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
+                            <div class="font-semibold text-teal-700">🛍️ ของฝากห้ามพลาด (ซื้อที่ตลาดดาวเรือง)</div>
+                            <p class="mt-1">• <b>เมล็ดกาแฟที่ราบสูงโบลาเวน:</b> อาราบิก้าแท้กลิ่นหอมกรุ่น<br>• <b>ผ้าทอพื้นเมืองลาว & ผลไม้อบแห้ง</b></p>
+                        </div>
+                        <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
+                            <div class="font-semibold text-teal-700">🙏 วัฒนธรรมและมารยาทท้องถิ่น</div>
+                            <p class="mt-1">• การทักทายใช้คำว่า <b>"สะบายดี"</b> พร้อมยกมือไหว้<br>• การแต่งกายเข้าวัดควรแต่งกายสุภาพ สวมเสื้อมีแขนและกางเกง/กระโปรงคลุมเข่า<br>• ให้เกียรติสถานที่ศักดิ์สิทธิ์และชุมชนท้องถิ่น</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Image Highlights -->
+            <div class="bg-white p-6 rounded-2xl shadow-xs border border-slate-200">
+                <h3 class="font-bold text-slate-800 text-lg mb-4">✨ ไฮไลท์สถานที่ในทริปนี้</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+                    <div class="rounded-xl overflow-hidden shadow-xs border border-slate-100 bg-slate-50">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Tad_Fane_Waterfall.JPG/500px-Tad_Fane_Waterfall.JPG" alt="น้ำตกตาดฟาน" class="w-full h-36 object-cover">
+                        <div class="p-3 flex justify-between items-center">
+                            <span class="text-sm font-medium text-slate-700">น้ำตกตาดฟาน (ปากซอง)</span>
+                            <a href="https://maps.google.com/?cid=12041210588883239936" target="_blank" class="text-xs text-teal-600 font-semibold hover:underline">📍 แผนที่</a>
+                        </div>
+                    </div>
+                    <div class="rounded-xl overflow-hidden shadow-xs border border-slate-100 bg-slate-50">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Multiple_rows_of_golden_statues_of_the_Buddha_seated_with_flowers%2C_at_Wat_Phou_Salao%2C_Pakse%2C_Laos.jpg/500px-Multiple_rows_of_golden_statues_of_the_Buddha_seated_with_flowers%2C_at_Wat_Phou_Salao%2C_Pakse%2C_Laos.jpg" alt="วัดภูสะเหล้า" class="w-full h-36 object-cover">
+                        <div class="p-3 flex justify-between items-center">
+                            <span class="text-sm font-medium text-slate-700">วัดภูสะเหล้า ชมวิวเมือง</span>
+                            <a href="https://maps.google.com/?cid=1939674287014874476" target="_blank" class="text-xs text-teal-600 font-semibold hover:underline">📍 แผนที่</a>
+                        </div>
+                    </div>
+                    <div class="rounded-xl overflow-hidden shadow-xs border border-slate-100 bg-slate-50">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Coffee_plantations_Bolaven_Plateau_01.jpg/500px-Coffee_plantations_Bolaven_Plateau_01.jpg" alt="กาแฟโบลาเวน" class="w-full h-36 object-cover">
+                        <div class="p-3 flex justify-between items-center">
+                            <span class="text-sm font-medium text-slate-700">ไร่กาแฟโบลาเวน</span>
+                            <a href="https://maps.app.goo.gl/U74YY3CJUjFYdsWH7" target="_blank" class="text-xs text-teal-600 font-semibold hover:underline">📍 แผนที่</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Nearby Hotel Spots (Image Cards) -->
+            <div class="bg-white p-6 rounded-2xl shadow-xs border border-slate-200">
+                <h3 class="font-bold text-slate-800 text-lg mb-4">📍 พิกัดใกล้ที่พัก (Pakse Hotel)</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+                    <div class="rounded-xl overflow-hidden shadow-xs border border-slate-100 bg-slate-50">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Pakse_from_Le_Panorama.jpg/500px-Pakse_from_Le_Panorama.jpg" alt="Le Panorama Rooftop" class="w-full h-36 object-cover">
+                        <div class="p-3 flex justify-between items-center">
+                            <span class="text-sm font-medium text-slate-700">Le Panorama Rooftop</span>
+                            <a href="https://maps.google.com/?cid=2691469813599317642" target="_blank" class="text-xs text-teal-600 font-semibold hover:underline">📍 แผนที่</a>
+                        </div>
+                    </div>
+                    <div class="rounded-xl border border-slate-100 bg-slate-50 p-4 flex flex-col justify-between">
+                        <div>
+                            <div class="text-2xl mb-2">☕</div>
+                            <span class="text-sm font-medium text-slate-700">Sip Coffee & Bakery</span>
+                            <p class="text-xs text-slate-500 mt-1">เดินเท้าจากโรงแรม 3-5 นาที</p>
+                        </div>
+                        <a href="https://maps.google.com/?q=Sip+Coffee+and+Bakery+Pakse+Laos" target="_blank" class="text-xs text-teal-600 font-semibold hover:underline mt-3 inline-block">📍 แผนที่</a>
+                    </div>
+                    <div class="rounded-xl border border-slate-100 bg-slate-50 p-4 flex flex-col justify-between">
+                        <div>
+                            <div class="text-2xl mb-2">🍲</div>
+                            <span class="text-sm font-medium text-slate-700">ร้านเรณู / แหนมเนืองป้าปุ๊ย</span>
+                            <p class="text-xs text-slate-500 mt-1">อาหารเวียดนาม-ลาวพื้นเมือง</p>
+                        </div>
+                        <a href="https://maps.google.com/?q=Renu+Nem+Nuong+Restaurant+Pakse+Laos" target="_blank" class="text-xs text-teal-600 font-semibold hover:underline mt-3 inline-block">📍 แผนที่</a>
+                    </div>
+                    <div class="rounded-xl border border-slate-100 bg-slate-50 p-4 flex flex-col justify-between">
+                        <div>
+                            <div class="text-2xl mb-2">🛒</div>
+                            <span class="text-sm font-medium text-slate-700">ร้านสะดวกซื้อ & มินิมาร์ท</span>
+                            <p class="text-xs text-slate-500 mt-1">ใกล้โรงแรม เปิดเช้าถึงค่ำ</p>
+                        </div>
+                        <a href="https://maps.google.com/?cid=2691469813599317642" target="_blank" class="text-xs text-teal-600 font-semibold hover:underline mt-3 inline-block">📍 แผนที่ (บริเวณโรงแรม)</a>
+                    </div>
+                </div>
+                <p class="text-xs text-slate-400 mt-4">* Sip Coffee & Bakery และร้านเรณู/แหนมเนืองป้าปุ๊ย เป็นร้านท้องถิ่นขนาดเล็กที่ไม่มีภาพในฐานข้อมูลรูปเสรี จึงแสดงเฉพาะพิกัดแผนที่</p>
+            </div>
+        </section>
+
+        <!-- TAB 2: ITINERARY -->
+        <section id="tab-itinerary" class="space-y-6 hidden">
+            <div class="bg-white p-6 rounded-2xl shadow-xs border border-slate-200">
+                <h2 class="text-xl font-bold text-slate-800 mb-6 flex items-center gap-2">
+                    <span>🗺️</span> แผนการเดินทางแบบละเอียด 3 วัน 2 คืน (พร้อมลิงก์แผนที่นำทาง)
+                </h2>
+
+                <div class="flex gap-2 mb-6 overflow-x-auto no-scrollbar">
+                    <button onclick="switchDay(1)" id="daybtn-1" class="day-btn px-4 py-2 rounded-lg text-sm font-medium whitespace-nowrap transition-all bg-teal-600 text-white shadow-sm">วันที่ 1</button>
+                    <button onclick="switchDay(2)" id="daybtn-2" class="day-btn px-4 py-2 rounded-lg text-sm font-medium whitespace-nowrap transition-all text-slate-600 bg-slate-50 border border-slate-200 hover:bg-slate-100">วันที่ 2</button>
+                    <button onclick="switchDay(3)" id="daybtn-3" class="day-btn px-4 py-2 rounded-lg text-sm font-medium whitespace-nowrap transition-all text-slate-600 bg-slate-50 border border-slate-200 hover:bg-slate-100">วันที่ 3</button>
+                </div>
+
+                <div id="day-1">
+                    <h3 class="text-lg font-bold text-teal-700">วันที่ 1: ออกเดินทางจากดอนเมือง ➔ ข้ามแดนช่องเม็ก ➔ ปากเซ & ชมวิววัดภูสะเหล้า</h3>
+                        <div class="mt-4 space-y-4">
+                            <div class="bg-slate-50 p-4 rounded-xl border border-slate-100 flex flex-col sm:flex-row gap-4 items-start">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Don_Mueang_Airport_-_Domestic_terminal_Check-in_area.JPG/500px-Don_Mueang_Airport_-_Domestic_terminal_Check-in_area.JPG" alt="เคาน์เตอร์เช็คอิน สนามบินดอนเมือง" class="w-full sm:w-32 h-24 object-cover rounded-lg">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-start">
+                                        <h4 class="font-semibold text-slate-800">✈️ 05:30 น. - สแตนด์บายที่สนามบินดอนเมือง (DMK)</h4>
+                                        <a href="https://maps.google.com/?q=Don+Mueang+International+Airport+Bangkok" target="_blank" class="bg-teal-100 text-teal-800 text-xs px-2.5 py-1 rounded-lg font-medium hover:bg-teal-200 transition-colors flex items-center gap-1 whitespace-nowrap">📍 เปิดแผนที่</a>
+                                    </div>
+                                    <p class="text-sm text-slate-600 mt-1">สมาชิกทั้ง 6 ท่านพร้อมกันที่เคาน์เตอร์เช็คอิน Thai Lion Air โหลดกระเป๋า เตรียมบัตรประชาชน/พาสปอร์ตให้พร้อม</p>
+                                </div>
+                            </div>
+                            <div class="bg-slate-50 p-4 rounded-xl border border-slate-100 flex flex-col sm:flex-row gap-4 items-start">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Thai_lion_air_Boeing_737-900ER_at_Don_Muang_International_Airport.jpg/500px-Thai_lion_air_Boeing_737-900ER_at_Don_Muang_International_Airport.jpg" alt="เครื่องบิน Thai Lion Air ที่สนามบินดอนเมือง" class="w-full sm:w-32 h-24 object-cover rounded-lg">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-start">
+                                        <h4 class="font-semibold text-slate-800">✈️ 07:30 - 08:40 น. - เที่ยวบิน SL 0620 บินสู่จังหวัดอุบลราชธานี</h4>
+                                        <a href="https://maps.google.com/?q=Ubon+Ratchathani+Airport" target="_blank" class="bg-teal-100 text-teal-800 text-xs px-2.5 py-1 rounded-lg font-medium hover:bg-teal-200 transition-colors flex items-center gap-1 whitespace-nowrap">📍 เปิดแผนที่</a>
+                                    </div>
+                                    <p class="text-sm text-slate-600 mt-1">เดินทางถึงท่าอากาศยานอุบลราชธานี (UBP) รับสัมภาระ และพบกับคนขับรถตู้ส่วนตัวที่มารอรับหน้าสนามบิน</p>
+                                </div>
+                            </div>
+                            <div class="bg-slate-50 p-4 rounded-xl border border-slate-100 flex flex-col sm:flex-row gap-4 items-start">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Chong_Mek_Pass_in_Ubon_Ratchathani.jpg/500px-Chong_Mek_Pass_in_Ubon_Ratchathani.jpg" alt="ด่านช่องเม็ก อุบลราชธานี" class="w-full sm:w-32 h-24 object-cover rounded-lg">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-start">
+                                        <h4 class="font-semibold text-slate-800">🚗 09:00 - 11:30 น. - เดินทางสู่ด่านช่องเม็ก & ทำพิธีการข้ามแดน</h4>
+                                        <a href="https://maps.google.com/?q=Chong+Mek+Border+Checkpoint+Thailand" target="_blank" class="bg-teal-100 text-teal-800 text-xs px-2.5 py-1 rounded-lg font-medium hover:bg-teal-200 transition-colors flex items-center gap-1 whitespace-nowrap">📍 เปิดแผนที่</a>
+                                    </div>
+                                    <p class="text-sm text-slate-600 mt-1">นั่งรถตู้จากสนามบินอุบลฯ ไปยังด่านช่องเม็ก (อ.พิบูลมังสาหาร) ระยะทางประมาณ 90 กม. ใช้เวลาเดินทาง 1 ชั่วโมง 30 นาที ดำเนินการประทับตราพาสปอร์ตฝั่งไทยและฝั่งลาว (ด่านวังเต่า)</p>
+                                </div>
+                            </div>
+                            <div class="bg-slate-50 p-4 rounded-xl border border-slate-100 flex flex-col sm:flex-row gap-4 items-start">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/2024-11-10_Pakse.jpg/500px-2024-11-10_Pakse.jpg" alt="ตัวเมืองปากเซ" class="w-full sm:w-32 h-24 object-cover rounded-lg">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-start">
+                                        <h4 class="font-semibold text-slate-800">🍜 11:30 - 13:00 น. - มุ่งหน้าเข้าเมืองปากเซ & ทานมื้อเที่ยง</h4>
+                                        <a href="https://maps.google.com/?q=Pakse+Laos" target="_blank" class="bg-teal-100 text-teal-800 text-xs px-2.5 py-1 rounded-lg font-medium hover:bg-teal-200 transition-colors flex items-center gap-1 whitespace-nowrap">📍 เปิดแผนที่</a>
+                                    </div>
+                                    <p class="text-sm text-slate-600 mt-1">เดินทางต่อเข้าสู่ตัวเมืองปากเซ (ประมาณ 45 กม.) แวะทานอาหารท้องถิ่น เช่น ข้าวเปียกเส้นลาวรสชาติเข้มข้น</p>
+                                </div>
+                            </div>
+                            <div class="bg-slate-50 p-4 rounded-xl border border-slate-100 flex flex-col sm:flex-row gap-4 items-start">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Multiple_rows_of_golden_statues_of_the_Buddha_seated_with_flowers%2C_at_Wat_Phou_Salao%2C_Pakse%2C_Laos.jpg/500px-Multiple_rows_of_golden_statues_of_the_Buddha_seated_with_flowers%2C_at_Wat_Phou_Salao%2C_Pakse%2C_Laos.jpg" alt="วัดภูสะเหล้า" class="w-full sm:w-32 h-24 object-cover rounded-lg">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-start">
+                                        <h4 class="font-semibold text-slate-800">🛕 15:00 - 17:00 น. - วัดภูสะเหล้า</h4>
+                                        <a href="https://maps.google.com/?cid=1939674287014874476" target="_blank" class="bg-teal-100 text-teal-800 text-xs px-2.5 py-1 rounded-lg font-medium hover:bg-teal-200 transition-colors flex items-center gap-1">📍 เปิดแผนที่</a>
+                                    </div>
+                                    <p class="text-xs text-teal-600 mt-0.5">📍 ห่างจากตัวเมือง 6 - 8 กม. (ข้ามฝั่งแม่น้ำโขง)</p>
+                                    <p class="text-sm text-slate-600 mt-1">ขึ้นไปสักการะพระพุทธรูปองค์ใหญ่บนยอดเขา ชมวิวทัศนียภาพแม่น้ำโขงและเมืองปากเซแบบ 360 องศาในช่วงเย็น</p>
+                                </div>
+                            </div>
+                            <div class="bg-slate-50 p-4 rounded-xl border border-slate-100 flex flex-col sm:flex-row gap-4 items-start">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/2024-11-09_Sunset_over_Mekong_in_Pakse.jpg/500px-2024-11-09_Sunset_over_Mekong_in_Pakse.jpg" alt="พระอาทิตย์ตกริมแม่น้ำโขงที่ปากเซ" class="w-full sm:w-32 h-24 object-cover rounded-lg">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-start">
+                                        <h4 class="font-semibold text-slate-800">🏨 17:30 น. - เช็คอินโรงแรม & ดินเนอร์ยามค่ำคืน</h4>
+                                        <a href="https://maps.google.com/?cid=2691469813599317642" target="_blank" class="bg-teal-100 text-teal-800 text-xs px-2.5 py-1 rounded-lg font-medium hover:bg-teal-200 transition-colors whitespace-nowrap flex items-center gap-1">📍 แผนที่</a>
+                                    </div>
+                                    <p class="text-sm text-slate-600 mt-1">เข้าพักที่ <b>Pakse Hotel & Restaurant</b> และดินเนอร์ชมพระอาทิตย์ตกดินริมแม่น้ำที่ <b>Le Panorama Rooftop</b> บนดาดฟ้าโรงแรม</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                <div id="day-2" class="hidden">
+                    <h3 class="text-lg font-bold text-teal-700">วันที่ 2: ตะลุยธรรมชาติที่ราบสูงโบลาเวน - น้ำตกตาดฟาน/ตาดเยือง - ชิมกาแฟสด</h3>
+                        <div class="mt-4 space-y-4">
+                            <div class="bg-slate-50 p-4 rounded-xl border border-slate-100 flex flex-col sm:flex-row gap-4 items-start">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Pakse_from_Le_Panorama.jpg/500px-Pakse_from_Le_Panorama.jpg" alt="วิวเมืองปากเซจากดาดฟ้า Pakse Hotel" class="w-full sm:w-32 h-24 object-cover rounded-lg">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-start">
+                                        <h4 class="font-semibold text-slate-800">🍳 08:00 - 09:00 น. - ทานอาหารเช้าที่โรงแรม</h4>
+                                        <a href="https://maps.google.com/?cid=2691469813599317642" target="_blank" class="bg-teal-100 text-teal-800 text-xs px-2.5 py-1 rounded-lg font-medium hover:bg-teal-200 transition-colors flex items-center gap-1 whitespace-nowrap">📍 เปิดแผนที่</a>
+                                    </div>
+                                    <p class="text-sm text-slate-600 mt-1">เตรียมความพร้อม นัดพบคนขับรถตู้ที่ล็อบบี้เพื่อออกเดินทางสู่โซนที่ราบสูง</p>
+                                </div>
+                            </div>
+                            <div class="bg-slate-50 p-4 rounded-xl border border-slate-100 flex flex-col sm:flex-row gap-4 items-start">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Tad_Fane_Waterfall.JPG/500px-Tad_Fane_Waterfall.JPG" alt="น้ำตกตาดฟาน" class="w-full sm:w-32 h-24 object-cover rounded-lg">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-start">
+                                        <h4 class="font-semibold text-slate-800">🌊 09:30 - 12:00 น. - น้ำตกตาดฟาน & น้ำตกตาดเยือง</h4>
+                                        <a href="https://maps.google.com/?cid=12041210588883239936" target="_blank" class="bg-teal-100 text-teal-800 text-xs px-2.5 py-1 rounded-lg font-medium hover:bg-teal-200 transition-colors flex items-center gap-1">📍 เปิดแผนที่</a>
+                                    </div>
+                                    <p class="text-xs text-teal-600 mt-0.5">📍 อ.ปากซอง ห่างจากปากเซ 35 - 40 กม.</p>
+                                    <p class="text-sm text-slate-600 mt-1">ชมความอลังการของน้ำตกคู่แฝดกลางหุบเขาที่น้ำหลากสวยงามที่สุดในหน้าฝน (สำหรับสายตื่นเต้นสามารถลองเล่น Zipline ข้ามหน้าผาได้)</p>
+                                </div>
+                            </div>
+                            <div class="bg-slate-50 p-4 rounded-xl border border-slate-100 flex flex-col sm:flex-row gap-4 items-start">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Paddy_field_Bolaven_Plateau.jpg/500px-Paddy_field_Bolaven_Plateau.jpg" alt="ทุ่งนาบนที่ราบสูงโบลาเวน โซนปากซอง" class="w-full sm:w-32 h-24 object-cover rounded-lg">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-start">
+                                        <h4 class="font-semibold text-slate-800">🥗 12:00 - 13:30 น. - พักรับประทานอาหารกลางวัน</h4>
+                                        <a href="https://maps.google.com/?q=Paksong+Laos" target="_blank" class="bg-teal-100 text-teal-800 text-xs px-2.5 py-1 rounded-lg font-medium hover:bg-teal-200 transition-colors flex items-center gap-1 whitespace-nowrap">📍 เปิดแผนที่</a>
+                                    </div>
+                                    <p class="text-sm text-slate-600 mt-1">ทานอาหารกลางวันท่ามกลางบรรยากาศธรรมชาติโซนปากซอง</p>
+                                </div>
+                            </div>
+                            <div class="bg-slate-50 p-4 rounded-xl border border-slate-100 flex flex-col sm:flex-row gap-4 items-start">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Coffee_plantations_Bolaven_Plateau_01.jpg/500px-Coffee_plantations_Bolaven_Plateau_01.jpg" alt="ไร่กาแฟที่ราบสูงโบลาเวน" class="w-full sm:w-32 h-24 object-cover rounded-lg">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-start">
+                                        <h4 class="font-semibold text-slate-800">☕ 14:00 - 16:30 น. - แวะคาเฟ่ & ไร่กาแฟบนที่ราบสูงโบลาเวน</h4>
+                                        <a href="https://maps.app.goo.gl/U74YY3CJUjFYdsWH7" target="_blank" class="bg-teal-100 text-teal-800 text-xs px-2.5 py-1 rounded-lg font-medium hover:bg-teal-200 transition-colors flex items-center gap-1">📍 เปิดแผนที่</a>
+                                    </div>
+                                    <p class="text-xs text-teal-600 mt-0.5">📍 โซนเมืองปากซอง</p>
+                                    <p class="text-sm text-slate-600 mt-1">จิบกาแฟอาราบิก้าแท้ๆ ปลูกบนภูเขาไฟเก่าที่อุดมสมบูรณ์ พร้อมชมแปลงปลูกกาแฟและวิวหมอกฝน</p>
+                                </div>
+                            </div>
+                            <div class="bg-slate-50 p-4 rounded-xl border border-slate-100 flex flex-col sm:flex-row gap-4 items-start">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/View_of_Pakse.jpg/500px-View_of_Pakse.jpg" alt="วิวเมืองปากเซ" class="w-full sm:w-32 h-24 object-cover rounded-lg">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-start">
+                                        <h4 class="font-semibold text-slate-800">🌙 17:30 น. - เดินทางกลับเข้าตัวเมืองปากเซ</h4>
+                                        <a href="https://maps.google.com/?q=Pakse+Laos" target="_blank" class="bg-teal-100 text-teal-800 text-xs px-2.5 py-1 rounded-lg font-medium hover:bg-teal-200 transition-colors flex items-center gap-1 whitespace-nowrap">📍 เปิดแผนที่</a>
+                                    </div>
+                                    <p class="text-sm text-slate-600 mt-1">พักผ่อนตามอัธยาศัย ทานมื้อเย็นร้านอาหารพื้นเมืองในเมืองปากเซ</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                <div id="day-3" class="hidden">
+                    <h3 class="text-lg font-bold text-teal-700">วันที่ 3: ตลาดดาวเรือง ➔ ข้ามแดนกลับอุบลฯ ➔ บินกลับกรุงเทพฯ</h3>
+                        <div class="mt-4 space-y-4">
+                            <div class="bg-slate-50 p-4 rounded-xl border border-slate-100 flex flex-col sm:flex-row gap-4 items-start">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/The_Mekong_in_Pakse.jpg/500px-The_Mekong_in_Pakse.jpg" alt="แม่น้ำโขงที่ปากเซยามเช้า" class="w-full sm:w-32 h-24 object-cover rounded-lg">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-start">
+                                        <h4 class="font-semibold text-slate-800">🍳 08:00 - 09:00 น. - เช็คเอาท์ & ฝากสัมภาระ</h4>
+                                        <a href="https://maps.google.com/?cid=2691469813599317642" target="_blank" class="bg-teal-100 text-teal-800 text-xs px-2.5 py-1 rounded-lg font-medium hover:bg-teal-200 transition-colors flex items-center gap-1 whitespace-nowrap">📍 เปิดแผนที่</a>
+                                    </div>
+                                    <p class="text-sm text-slate-600 mt-1">ทานอาหารเช้าที่โรงแรม เช็คเอาท์และเตรียมตัวเดินทางช่วงเช้า</p>
+                                </div>
+                            </div>
+                            <div class="bg-slate-50 p-4 rounded-xl border border-slate-100 flex flex-col sm:flex-row gap-4 items-start">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Pakse_market.jpg/500px-Pakse_market.jpg" alt="ตลาดในเมืองปากเซ" class="w-full sm:w-32 h-24 object-cover rounded-lg">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-start">
+                                        <h4 class="font-semibold text-slate-800">🛍️ 09:30 - 11:30 น. - ตลาดดาวเรือง</h4>
+                                        <a href="https://maps.google.com/?q=%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%94%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%A3%E0%B8%B9%E0%B8%A2%E0%B8%87+%E0%B8%9B%E0%B8%B8%E0%B8%81%E0%B9%80%E0%B8%81" target="_blank" class="bg-teal-100 text-teal-800 text-xs px-2.5 py-1 rounded-lg font-medium hover:bg-teal-200 transition-colors flex items-center gap-1">📍 เปิดแผนที่</a>
+                                    </div>
+                                    <p class="text-xs text-teal-600 mt-0.5">📍 ตลาดใหญ่ใจกลางเมืองปากเซ</p>
+                                    <p class="text-sm text-slate-600 mt-1">เลือกซื้อของฝากขึ้นชื่อ เช่น เมล็ดกาแฟปากซอง, ชา, ผลไม้อบแห้ง, หรือผ้าทอพื้นเมืองลาว</p>
+                                </div>
+                            </div>
+                            <div class="bg-slate-50 p-4 rounded-xl border border-slate-100 flex flex-col sm:flex-row gap-4 items-start">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Chong_Mek_Pass_in_Ubon_Ratchathani.jpg/500px-Chong_Mek_Pass_in_Ubon_Ratchathani.jpg" alt="ด่านช่องเม็ก อุบลราชธานี" class="w-full sm:w-32 h-24 object-cover rounded-lg">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-start">
+                                        <h4 class="font-semibold text-slate-800">🚗 11:30 - 14:00 น. - เดินทางไปด่านช่องเม็ก & ข้ามฝั่งไทย</h4>
+                                        <a href="https://maps.google.com/?q=Chong+Mek+Border+Checkpoint+Thailand" target="_blank" class="bg-teal-100 text-teal-800 text-xs px-2.5 py-1 rounded-lg font-medium hover:bg-teal-200 transition-colors flex items-center gap-1 whitespace-nowrap">📍 เปิดแผนที่</a>
+                                    </div>
+                                    <p class="text-sm text-slate-600 mt-1">นั่งรถตู้เดินทางออกจากเมืองปากเซ มุ่งหน้าสู่ด่านพรมแดนวังเต่า-ช่องเม็ก ดำเนินพิธีการตรวจคนเข้าเมืองกลับเข้าสู่ฝั่งไทย</p>
+                                </div>
+                            </div>
+                            <div class="bg-slate-50 p-4 rounded-xl border border-slate-100 flex flex-col sm:flex-row gap-4 items-start">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Ubon_Ratchatani_Airport_-_January_2026.jpg/500px-Ubon_Ratchatani_Airport_-_January_2026.jpg" alt="สนามบินอุบลราชธานี" class="w-full sm:w-32 h-24 object-cover rounded-lg">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-start">
+                                        <h4 class="font-semibold text-slate-800">🚙 14:00 - 15:30 น. - รถตู้ส่งสนามบินอุบลราชธานี (UBP)</h4>
+                                        <a href="https://maps.google.com/?q=Ubon+Ratchathani+Airport" target="_blank" class="bg-teal-100 text-teal-800 text-xs px-2.5 py-1 rounded-lg font-medium hover:bg-teal-200 transition-colors flex items-center gap-1 whitespace-nowrap">📍 เปิดแผนที่</a>
+                                    </div>
+                                    <p class="text-sm text-slate-600 mt-1">เดินทางจากด่านช่องเม็กเข้าสู่สนามบินอุบลราชธานี เพื่อเตรียมเช็คอินขากลับ</p>
+                                </div>
+                            </div>
+                            <div class="bg-slate-50 p-4 rounded-xl border border-slate-100 flex flex-col sm:flex-row gap-4 items-start">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/201701_International_Terminal_of_DMK.jpg/500px-201701_International_Terminal_of_DMK.jpg" alt="อาคารผู้โดยสารสนามบินดอนเมือง" class="w-full sm:w-32 h-24 object-cover rounded-lg">
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-start">
+                                        <h4 class="font-semibold text-slate-800">✈️ 16:30 - 17:40 น. - เที่ยวบิน SL 629 กลับสู่สนามบินดอนเมือง</h4>
+                                        <a href="https://maps.google.com/?q=Don+Mueang+International+Airport+Bangkok" target="_blank" class="bg-teal-100 text-teal-800 text-xs px-2.5 py-1 rounded-lg font-medium hover:bg-teal-200 transition-colors flex items-center gap-1 whitespace-nowrap">📍 เปิดแผนที่</a>
+                                    </div>
+                                    <p class="text-sm text-slate-600 mt-1">เดินทางกลับถึงกรุงเทพฯ (ดอนเมือง) โดยสวัสดิภาพ จบทริปปากเซ 3 วัน 2 คืนอย่างประทับใจ</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+            </div>
+        </section>
+
+        <!-- TAB 3: BUDGET -->
+        <section id="tab-budget" class="space-y-6 hidden">
+            <div class="bg-white p-6 rounded-2xl shadow-xs border border-slate-200">
+                <h2 class="text-xl font-bold text-slate-800 mb-4">💰 สรุปงบประมาณและค่าใช้จ่าย (หาร 6 คน)</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                    <!-- Van & Logistics -->
+                    <div class="bg-slate-50 p-5 rounded-xl border border-slate-200">
+                        <h3 class="font-bold text-slate-700 mb-3 flex justify-between items-center">
+                            <span>🚗 ค่าใช้จ่ายส่วนกลางทริป</span>
+                            <span class="text-teal-600 text-sm">14,000 บาทรวม</span>
+                        </h3>
+                        <ul class="space-y-2 text-sm text-slate-600 divide-y divide-slate-200/60">
+                            <li class="flex justify-between pt-1"><span>ค่ารถตู้ (1,800 × 3 วัน)</span> <span class="font-medium">5,400 บาท</span></li>
+                            <li class="flex justify-between pt-2"><span>ค่าน้ำมันทั้งทริป</span> <span class="font-medium">~3,000 บาท</span></li>
+                            <li class="flex justify-between pt-2"><span>ค่าที่พักคนขับ (500 × 2 คืน)</span> <span class="font-medium">1,000 บาท</span></li>
+                            <li class="flex justify-between pt-2"><span>ค่าด่านทั้งทริป</span> <span class="font-medium">~500 บาท</span></li>
+                            <li class="flex justify-between pt-2"><span>ค่ารถวิ่งถนนลาว</span> <span class="font-medium">2,000 บาท</span></li>
+                            <li class="flex justify-between pt-2"><span>ค่าประกัน (350 × 6 คน)</span> <span class="font-medium">2,100 บาท</span></li>
+                        </ul>
+                        <div class="mt-4 pt-3 border-t border-slate-200 flex justify-between font-bold text-slate-800">
+                            <span>เฉลี่ยต่อคน (ค่าส่วนกลาง):</span>
+                            <span class="text-teal-700">2,333.33 บาท</span>
+                        </div>
+                    </div>
+
+                    <!-- Accommodation -->
+                    <div class="bg-slate-50 p-5 rounded-xl border border-slate-200">
+                        <h3 class="font-bold text-slate-700 mb-3 flex justify-between items-center">
+                            <span>🏨 ค่าที่พัก (Pakse Hotel)</span>
+                            <span class="text-teal-600 text-sm">22,780.44 บาทรวม</span>
+                        </h3>
+                        <p class="text-xs text-slate-500 mb-3">Deluxe Double Or Twin Room จำนวน 2 ห้อง สำหรับ 6 ท่าน เข้าพัก 2 คืน (รวมภาษีและค่าบริการแล้ว)</p>
+                        <div class="bg-white p-3 rounded-lg border border-slate-200 text-sm space-y-1">
+                            <div class="flex justify-between"><span>ยอดรวมค่าที่พัก:</span> <span class="font-medium">22,780.44 บาท</span></div>
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-slate-200 flex justify-between font-bold text-slate-800">
+                            <span>เฉลี่ยต่อคน (ค่าที่พัก):</span>
+                            <span class="text-teal-700">3,796.74 บาท</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Total Summary Banner -->
+                <div class="bg-gradient-to-r from-teal-700 to-emerald-800 text-white p-6 rounded-2xl flex flex-col sm:flex-row justify-between items-center gap-4">
+                    <div>
+                        <div class="text-teal-200 text-sm font-medium">ยอดรวมสุทธิเฉลี่ยต่อสมาชิก (ส่วนกลาง + ที่พัก)</div>
+                        <div class="text-3xl font-extrabold mt-1">6,130.07 บาท / คน</div>
+                    </div>
+                    <div class="bg-white/10 px-4 py-2 rounded-xl text-xs text-teal-100 border border-white/20 text-center sm:text-right">
+                        * ยังไม่รวมค่าอาหารส่วนตัว<br>และค่าใช้จ่ายช้อปปิ้งส่วนบุคคล
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 4: MEMBERS -->
+        <section id="tab-members" class="space-y-6 hidden">
+            <div class="bg-white p-6 rounded-2xl shadow-xs border border-slate-200">
+                <h2 class="text-xl font-bold text-slate-800 mb-4">👥 รายชื่อเพื่อนร่วมทริป (6 ท่าน)</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-6">
+                    <div class="p-3 bg-slate-50 rounded-xl border border-slate-100 flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-full bg-teal-100 text-teal-700 flex items-center font-bold justify-center text-sm">1</span>
+                        <span class="font-medium text-slate-700">MR. BENJAPOL MORYA</span>
+                    </div>
+                    <div class="p-3 bg-slate-50 rounded-xl border border-slate-100 flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-full bg-teal-100 text-teal-700 flex items-center font-bold justify-center text-sm">2</span>
+                        <span class="font-medium text-slate-700">MR. NAVAPOL MONGKOLWEERAPANT</span>
+                    </div>
+                    <div class="p-3 bg-slate-50 rounded-xl border border-slate-100 flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-full bg-teal-100 text-teal-700 flex items-center font-bold justify-center text-sm">3</span>
+                        <span class="font-medium text-slate-700">MR. PARINYA KAMNOED</span>
+                    </div>
+                    <div class="p-3 bg-slate-50 rounded-xl border border-slate-100 flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-full bg-teal-100 text-teal-700 flex items-center font-bold justify-center text-sm">4</span>
+                        <span class="font-medium text-slate-700">MR. THITIPHUM BURANAWIVAT</span>
+                    </div>
+                    <div class="p-3 bg-slate-50 rounded-xl border border-slate-100 flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-full bg-teal-100 text-teal-700 flex items-center font-bold justify-center text-sm">5</span>
+                        <span class="font-medium text-slate-700">MR. NAPAT BUACHUEN</span>
+                    </div>
+                    <div class="p-3 bg-slate-50 rounded-xl border border-slate-100 flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-full bg-teal-100 text-teal-700 flex items-center font-bold justify-center text-sm">6</span>
+                        <span class="font-medium text-slate-700">MR. SUPASIN SRIPHRUDTHA</span>
+                    </div>
+                </div>
+
+                <h3 class="font-bold text-slate-800 text-lg mb-3">✈️ ข้อมูลเที่ยวบิน</h3>
+                <div class="space-y-3">
+                    <div class="p-4 bg-teal-50/50 rounded-xl border border-teal-100">
+                        <div class="font-bold text-teal-800">ขาไป: วันศุกร์ที่ 28 สิงหาคม 2026</div>
+                        <p class="text-sm text-slate-600 mt-1">สายการบิน <b>Thai Lion Air</b> เที่ยวบิน <b>SL 0620</b> | ดอนเมือง (DMK) 07:30 ➔ อุบลราชธานี (UBP) 08:40</p>
+                    </div>
+                    <div class="p-4 bg-teal-50/50 rounded-xl border border-teal-100">
+                        <div class="font-bold text-teal-800">ขากลับ: วันอาทิตย์ที่ 30 สิงหาคม 2026</div>
+                        <p class="text-sm text-slate-600 mt-1">สายการบิน <b>Thai Lion Air</b> เที่ยวบิน <b>SL 629</b> | อุบลราชธานี (UBP) 16:30 ➔ ดอนเมือง (DMK) 17:40</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 5: DOCUMENTS -->
+        <section id="tab-documents" class="space-y-6 hidden">
+            <div class="bg-white p-6 rounded-2xl shadow-xs border border-slate-200 space-y-6">
+                <h2 class="text-xl font-bold text-slate-800 flex items-center gap-2">
+                    <span>📄</span> เอกสารและหลักฐานที่ต้องใช้ในแต่ละจุดตรวจ
+                </h2>
+                <p class="text-sm text-slate-600">รวบรวมรายการเอกสารสำคัญที่สมาชิกทั้ง 6 ท่านต้องเตรียมพกติดตัวให้พร้อมตลอดการเดินทาง เพื่อความรวดเร็วในการผ่านด่านและเช็คอิน</p>
+
+                <!-- Checkpoints Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    
+                    <!-- 1. Airport Check-in -->
+                    <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200 space-y-3">
+                        <div class="flex items-center gap-2 text-teal-700 font-bold text-base">
+                            <span>✈️</span> <h3>1. สนามบิน (ดอนเมือง & อุบลราชธานี)</h3>
+                        </div>
+                        <ul class="space-y-2 text-sm text-slate-600">
+                            <li class="flex items-start gap-2">
+                                <span class="text-teal-600 font-bold">✔</span>
+                                <div><b>บัตรประจำตัวประชาชน (ตัวจริง):</b> ใช้สำหรับเช็คอินตั๋วเครื่องบินภายในประเทศ (Thai Lion Air สายการบินดอนเมือง - อุบลฯ) และแสดงตน</div>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-teal-600 font-bold">✔</span>
+                                <div><b>หนังสือเดินทาง (Passport):</b> ควรพกติดตัวไว้เลยตั้งแต่ขึ้นเครื่อง เพื่อความสะดวกในการเตรียมพร้อมข้ามด่าน ตรวจสอบอายุเหลือมากกว่า 6 เดือน</div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- 2. Border Checkpoint -->
+                    <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200 space-y-3">
+                        <div class="flex items-center gap-2 text-teal-700 font-bold text-base">
+                            <span>🛂</span> <h3>2. ด่านพรมแดน (ช่องเม็ก - วังเต่า)</h3>
+                        </div>
+                        <ul class="space-y-2 text-sm text-slate-600">
+                            <li class="flex items-start gap-2">
+                                <span class="text-teal-600 font-bold">✔</span>
+                                <div><b>หนังสือเดินทาง (Passport ตัวจริง):</b> ต้องมีอายุใช้งานเหลือไม่น้อยกว่า 6 เดือนนับจากวันเดินทาง</div>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-teal-600 font-bold">✔</span>
+                                <div><b>ใบผ่านแดน / ใบขาเข้า-ขาออก (Immigration Card):</b> เจ้าหน้าที่ ตม. จะแจกให้กรอกตอนข้ามฝั่งลาว (ควรพกปากกาส่วนตัวสีน้ำเงินไปด้วย)</div>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-teal-600 font-bold">✔</span>
+                                <div><b>ค่าธรรมเนียมผ่านด่าน:</b> เตรียมเงินสด (บาทหรือกีบ) สำหรับค่าธรรมเนียมประทับตราล่วงเวลา/วันหยุดตามระเบียบด่าน</div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- 3. Hotel Check-in -->
+                    <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200 space-y-3">
+                        <div class="flex items-center gap-2 text-teal-700 font-bold text-base">
+                            <span>🏨</span> <h3>3. การเช็คอินโรงแรม (Pakse Hotel)</h3>
+                        </div>
+                        <ul class="space-y-2 text-sm text-slate-600">
+                            <li class="flex items-start gap-2">
+                                <span class="text-teal-600 font-bold">✔</span>
+                                <div><b>หนังสือเดินทาง (Passport):</b> โรงแรมใน สปป.ลาว ทุกแห่งจำเป็นต้องใช้พาสปอร์ตของทุกคนที่เข้าพักเพื่อลงทะเบียนตามกฎหมายท้องถิ่น</div>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-teal-600 font-bold">✔</span>
+                                <div><b>ใบยืนยันการจอง (Booking Confirmation):</b> ไฟล์ PDF หรือภาพแคปหน้าจอการจองห้องพัก (Deluxe Double / Twin 2 ห้อง) เพื่อความรวดเร็วในการติดต่อเคาน์เตอร์</div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- 4. Van & Insurance -->
+                    <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200 space-y-3">
+                        <div class="flex items-center gap-2 text-teal-700 font-bold text-base">
+                            <span>🚗</span> <h3>4. รถตู้เช่า & ประกันการเดินทาง</h3>
+                        </div>
+                        <ul class="space-y-2 text-sm text-slate-600">
+                            <li class="flex items-start gap-2">
+                                <span class="text-teal-600 font-bold">✔</span>
+                                <div><b>กรมธรรม์ประกันภัยการเดินทาง:</b> เอกสารประกันภัยอุบัติเหตุ/สุขภาพต่างประเทศของสมาชิกทั้ง 6 ท่าน (เซฟเก็บไว้ในมือถือ)</div>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-teal-600 font-bold">✔</span>
+                                <div><b>เบอร์ติดต่อฉุกเฉิน / ข้อมูลคนขับรถ:</b> เบอร์โทรคนขับรถตู้ประจำทริปและเบอร์สถานเอกอัครราชทูตไทย ณ นครหลวงเวียงจันทน์ หรือสถานกงสุลใหญ่</div>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+
+                <!-- Pro tip box -->
+                <div class="p-4 bg-teal-50 rounded-xl border border-teal-100 flex items-start gap-3">
+                    <span class="text-xl">💡</span>
+                    <div class="text-sm text-teal-900">
+                        <b>คำแนะนำเพิ่มเติม:</b> แนะนำให้ถ่ายรูปหน้าพาสปอร์ตและบัตรประชาชนเก็บไว้ในอัลบั้มรูปมือถือ หรือส่งเข้าแชทกลุ่มไลน์ทริปเผื่อกรณีฉุกเฉินเอกสารสูญหาย
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 6: TIPS & LAO PHRASES -->
+        <section id="tab-tips" class="space-y-6 hidden">
+            <div class="bg-white p-6 rounded-2xl shadow-xs border border-slate-200 space-y-6">
+                <h2 class="text-xl font-bold text-slate-800">💡 การเตรียมตัว & ภาษาลาวในชีวิตประจำวัน</h2>
+
+                <!-- Lao Phrases Box -->
+                <div class="p-5 bg-teal-50 rounded-2xl border border-teal-100 space-y-3">
+                    <h3 class="font-bold text-teal-900 text-base flex items-center gap-2">
+                        <span>🗣️</span> คำพูดภาษาลาวที่น่าสนใจ (เพิ่มความม่วนซื่นในการเดินทาง)
+                    </h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-slate-700">
+                        <div class="bg-white p-3 rounded-xl border border-teal-100/60 shadow-2xs">
+                            <div class="font-bold text-teal-800">"สะบายดี" (Sabai-dee)</div>
+                            <p class="text-xs text-slate-500 mt-0.5">สวัสดี / ใช้ทักทาย</p>
+                        </div>
+                        <div class="bg-white p-3 rounded-xl border border-teal-100/60 shadow-2xs">
+                            <div class="font-bold text-teal-800">"ขอบใจหลายๆ" (Khob-jai lai-lai)</div>
+                            <p class="text-xs text-slate-500 mt-0.5">ขอบคุณมากๆ</p>
+                        </div>
+                        <div class="bg-white p-3 rounded-xl border border-teal-100/60 shadow-2xs">
+                            <div class="font-bold text-teal-800">"ม่วนซื่น" (Muan-suen)</div>
+                            <p class="text-xs text-slate-500 mt-0.5">สนุกสนาน เบิกบานใจ</p>
+                        </div>
+                        <div class="bg-white p-3 rounded-xl border border-teal-100/60 shadow-2xs">
+                            <div class="font-bold text-teal-800">"แซ่บอีหลี" (Saeb-ee-lee)</div>
+                            <p class="text-xs text-slate-500 mt-0.5">อร่อยมากๆ (ใช้ชมอาหาร)</p>
+                        </div>
+                        <div class="bg-white p-3 rounded-xl border border-teal-100/60 shadow-2xs">
+                            <div class="font-bold text-teal-800">"ท่อใด๋?" (Thor-dai?)</div>
+                            <p class="text-xs text-slate-500 mt-0.5">ราคาเท่าไหร่? (ถามราคาของ)</p>
+                        </div>
+                        <div class="bg-white p-3 rounded-xl border border-teal-100/60 shadow-2xs">
+                            <div class="font-bold text-teal-800">"บ่เป็นຫຍັງ" (Bo-pen-hyang)</div>
+                            <p class="text-xs text-slate-500 mt-0.5">ไม่เป็นไร / ด้วยความยินดี</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lao Conversation Examples -->
+                <div class="p-5 bg-teal-50 rounded-2xl border border-teal-100 space-y-4">
+                    <h3 class="font-bold text-teal-900 text-base flex items-center gap-2">
+                        <span>💬</span> ตัวอย่างบทสนทนาภาษาลาว ใช้จริงตอนเดินทาง
+                    </h3>
+
+                    <div>
+                        <div class="font-semibold text-teal-800 text-sm mb-2">🍜 สั่งอาหาร</div>
+                        <div class="space-y-2 text-sm">
+                            <div class="bg-white p-3 rounded-xl border border-teal-100/60 shadow-2xs">
+                                <div class="font-medium text-slate-800">"ขอเมนูแหน่ได้บ่?" <span class="text-slate-400 font-normal">(Khor menu nae dai bor?)</span></div>
+                                <p class="text-xs text-slate-500 mt-0.5">= ขอเมนูหน่อยได้ไหม?</p>
+                            </div>
+                            <div class="bg-white p-3 rounded-xl border border-teal-100/60 shadow-2xs">
+                                <div class="font-medium text-slate-800">"เอาອັນນີ້ໜຶ່ງທີ່, บ่เอาผักชี" <span class="text-slate-400 font-normal">(Ao an-ni neung thi, bor ao phak-chi)</span></div>
+                                <p class="text-xs text-slate-500 mt-0.5">= เอาอันนี้ 1 ที่ ไม่เอาผักชี</p>
+                            </div>
+                            <div class="bg-white p-3 rounded-xl border border-teal-100/60 shadow-2xs">
+                                <div class="font-medium text-slate-800">"เก็บເງິນแหน่" <span class="text-slate-400 font-normal">(Kep ngeun nae)</span></div>
+                                <p class="text-xs text-slate-500 mt-0.5">= เก็บเงินด้วยครับ/ค่ะ (ขอบิล)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="font-semibold text-teal-800 text-sm mb-2">🧭 ถามทาง</div>
+                        <div class="space-y-2 text-sm">
+                            <div class="bg-white p-3 rounded-xl border border-teal-100/60 shadow-2xs">
+                                <div class="font-medium text-slate-800">"ขอโทษเด้อ วัดภูสะเหล้าไปทางใด?" <span class="text-slate-400 font-normal">(Khor-thot der, ... pai thang dai?)</span></div>
+                                <p class="text-xs text-slate-500 mt-0.5">= ขอโทษนะครับ วัดภูสะเหล้าไปทางไหน?</p>
+                            </div>
+                            <div class="bg-white p-3 rounded-xl border border-teal-100/60 shadow-2xs">
+                                <div class="font-medium text-slate-800">"ไกลบ่? ไปทางใดสะดวก?" <span class="text-slate-400 font-normal">(Kai bor? Pai thang dai sa-duak?)</span></div>
+                                <p class="text-xs text-slate-500 mt-0.5">= ไกลไหม? ไปทางไหนสะดวก?</p>
+                            </div>
+                            <div class="bg-white p-3 rounded-xl border border-teal-100/60 shadow-2xs">
+                                <div class="font-medium text-slate-800">"ไปตรงๆ แล้วลี้ยวขวา" <span class="text-slate-400 font-normal">(Pai trong-trong laew liew khwa)</span></div>
+                                <p class="text-xs text-slate-500 mt-0.5">= คำตอบที่มักได้ยิน: ไปตรงๆ แล้วเลี้ยวขวา</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="font-semibold text-teal-800 text-sm mb-2">💰 ถามราคา / ต่อรอง (ที่ตลาดดาวเรือง)</div>
+                        <div class="space-y-2 text-sm">
+                            <div class="bg-white p-3 rounded-xl border border-teal-100/60 shadow-2xs">
+                                <div class="font-medium text-slate-800">"ອັນນີ້ท่อใด๋?" <span class="text-slate-400 font-normal">(An-ni thor-dai?)</span></div>
+                                <p class="text-xs text-slate-500 mt-0.5">= อันนี้ราคาเท่าไหร่?</p>
+                            </div>
+                            <div class="bg-white p-3 rounded-xl border border-teal-100/60 shadow-2xs">
+                                <div class="font-medium text-slate-800">"แพงໄป, ลดໄດ້บ่?" <span class="text-slate-400 font-normal">(Phaeng pai, lot dai bor?)</span></div>
+                                <p class="text-xs text-slate-500 mt-0.5">= แพงไป ลดได้ไหม?</p>
+                            </div>
+                            <div class="bg-white p-3 rounded-xl border border-teal-100/60 shadow-2xs">
+                                <div class="font-medium text-slate-800">"เอົາอันนี้ 2 อัน, ลดแหน่ได้บ่?" <span class="text-slate-400 font-normal">(Ao an-ni song an, lot nae dai bor?)</span></div>
+                                <p class="text-xs text-slate-500 mt-0.5">= เอาอันนี้ 2 อัน ลดหน่อยได้ไหม?</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="font-semibold text-teal-800 text-sm mb-2">🆘 วลีจำเป็นอื่นๆ</div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm">
+                            <div class="bg-white p-3 rounded-xl border border-teal-100/60 shadow-2xs">
+                                <div class="font-medium text-slate-800">"ຫ້ອງນ້ຳຢູ່ໃສ?" <span class="text-slate-400 font-normal">(Hong-nam yu sai?)</span></div>
+                                <p class="text-xs text-slate-500 mt-0.5">= ห้องน้ำอยู่ไหน?</p>
+                            </div>
+                            <div class="bg-white p-3 rounded-xl border border-teal-100/60 shadow-2xs">
+                                <div class="font-medium text-slate-800">"ຊ່ວຍແດ່!" <span class="text-slate-400 font-normal">(Suay dae!)</span></div>
+                                <p class="text-xs text-slate-500 mt-0.5">= ช่วยด้วย!</p>
+                            </div>
+                            <div class="bg-white p-3 rounded-xl border border-teal-100/60 shadow-2xs">
+                                <div class="font-medium text-slate-800">"เว้าซ้ำแหน่ได้บ่?" <span class="text-slate-400 font-normal">(Vao sam nae dai bor?)</span></div>
+                                <p class="text-xs text-slate-500 mt-0.5">= พูดอีกครั้งได้ไหม?</p>
+                            </div>
+                            <div class="bg-white p-3 rounded-xl border border-teal-100/60 shadow-2xs">
+                                <div class="font-medium text-slate-800">"บ่เข้าใจ / เข้าใจแล้ว" <span class="text-slate-400 font-normal">(Bor khao-jai / Khao-jai laew)</span></div>
+                                <p class="text-xs text-slate-500 mt-0.5">= ไม่เข้าใจ / เข้าใจแล้ว</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Currency Info -->
+                <div class="p-4 bg-slate-50 rounded-xl border border-slate-200">
+                    <h3 class="font-semibold text-slate-800 mb-2">💵 การแลกเงินและค่าครองชีพ</h3>
+                    <ul class="space-y-2 text-sm text-slate-600">
+                        <li>• <b>อัตราแลกเปลี่ยน:</b> ประมาณ 1 บาท ต่อ 680 กีบ (LAK)</li>
+                        <li>• <b>ตัวอย่างการแลกเงิน 3,000 บาท:</b> จะได้ประมาณ 2,040,000 กีบ</li>
+                        <li>• <b>ราคาอาหารทั่วไป:</b> ก๋วยเตี๋ยว/ข้าวเปียก ~40,000 - 60,000 กีบ (ราว 60-90 บาท)</li>
+                        <li>• <b>คำแนะนำ:</b> เงินบาทไทยยังใช้จ่ายสะดวกมาก แต่ควรแลกเงินกีบติดตัวไว้ส่วนหนึ่งและเตรียมแบงค์ย่อยของไทย (20, 50, 100) ไปให้พร้อม</li>
+                    </ul>
+                </div>
+
+                <!-- Packing Checklist -->
+                <div class="p-4 bg-slate-50 rounded-xl border border-slate-200">
+                    <h3 class="font-semibold text-slate-800 mb-2">🎒 สิ่งที่ควรเตรียมไป</h3>
+                    <ul class="space-y-2 text-sm text-slate-600">
+                        <li>• <b>หนังสือเดินทาง (Passport):</b> ต้องมีอายุใช้งานเหลือมากกว่า 6 เดือน</li>
+                        <li>• <b>รองเท้า:</b> รองเท้าผ้าใบหรือรองเท้ากันลื่นสำหรับเดินชมน้ำตก (ช่วง ส.ค. เป็นหน้าฝน ทางอาจแฉะ)</li>
+                        <li>• <b>อุปกรณ์กันฝน:</b> ร่มพับ หรือเสื้อกันฝนพกพา</li>
+                        <li>• <b>ยาส่วนตัว & ยากลางบ้าน:</b> ยาแก้เมารถ ยาทากันยุง และพลาสเตอร์ยา</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="max-w-5xl mx-auto px-4 py-8 text-center text-xs text-slate-400">
+        สร้างขึ้นเพื่ออำนวยความสะดวกสำหรับทริปปากเซของกลุ่มเพื่อน 28-30 สิงหาคม 2026 🇱🇦
+    </footer>
+
+    <!-- Script for Tab Switching -->
+    <script>
+        function switchTab(tabId) {
+            // Hide all sections
+            const tabs = ['overview', 'itinerary', 'budget', 'members', 'documents', 'tips'];
+            tabs.forEach(t => {
+                const el = document.getElementById('tab-' + t);
+                if (el) el.classList.add('hidden');
+                const btn = document.getElementById('btn-' + t);
+                if (btn) {
+                    btn.classList.remove('bg-teal-600', 'text-white', 'shadow-sm');
+                    btn.classList.add('text-slate-600', 'hover:bg-slate-100');
+                }
+            });
+
+            // Show selected section
+            const activeEl = document.getElementById('tab-' + tabId);
+            if (activeEl) activeEl.classList.remove('hidden');
+            const activeBtn = document.getElementById('btn-' + tabId);
+            if (activeBtn) {
+                activeBtn.classList.remove('text-slate-600', 'hover:bg-slate-100');
+                activeBtn.classList.add('bg-teal-600', 'text-white', 'shadow-sm');
+            }
+            
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function switchDay(dayId) {
+            [1, 2, 3].forEach(d => {
+                const el = document.getElementById('day-' + d);
+                if (el) el.classList.add('hidden');
+                const btn = document.getElementById('daybtn-' + d);
+                if (btn) {
+                    btn.classList.remove('bg-teal-600', 'text-white', 'shadow-sm');
+                    btn.classList.add('text-slate-600', 'bg-slate-50', 'border', 'border-slate-200', 'hover:bg-slate-100');
+                }
+            });
+
+            const activeEl = document.getElementById('day-' + dayId);
+            if (activeEl) activeEl.classList.remove('hidden');
+            const activeBtn = document.getElementById('daybtn-' + dayId);
+            if (activeBtn) {
+                activeBtn.classList.remove('text-slate-600', 'bg-slate-50', 'border', 'border-slate-200', 'hover:bg-slate-100');
+                activeBtn.classList.add('bg-teal-600', 'text-white', 'shadow-sm');
+            }
+        }
+    </script>
+</body>
+</html>
