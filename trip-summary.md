@@ -190,4 +190,4 @@ Deluxe Double/Twin 2 ห้อง สำหรับ 6 ท่าน 2 คืน 
 ---
 
 *สร้างขึ้นเพื่ออำนวยความสะดวกสำหรับทริปปากเซของกลุ่มเพื่อน 28–30 สิงหาคม 2026 🇱🇦*
-*(สรุปจาก [laospakse_trip.html](laospakse_trip.html))*
+*(สรุปจาก [index.html](index.html))*
