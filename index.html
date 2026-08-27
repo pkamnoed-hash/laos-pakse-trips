@@ -41,6 +41,7 @@
             <button onclick="switchTab('members')" id="btn-members" class="tab-btn px-4 py-2 font-medium text-sm rounded-lg transition-all whitespace-nowrap text-slate-600 hover:bg-slate-100">สมาชิก & เที่ยวบิน</button>
             <button onclick="switchTab('documents')" id="btn-documents" class="tab-btn px-4 py-2 font-medium text-sm rounded-lg transition-all whitespace-nowrap text-slate-600 hover:bg-slate-100">📄 เอกสารที่ต้องใช้</button>
             <button onclick="switchTab('tips')" id="btn-tips" class="tab-btn px-4 py-2 font-medium text-sm rounded-lg transition-all whitespace-nowrap text-slate-600 hover:bg-slate-100">การเตรียมตัว & ภาษาลาว</button>
+            <button onclick="switchTab('checklist')" id="btn-checklist" class="tab-btn px-4 py-2 font-medium text-sm rounded-lg transition-all whitespace-nowrap text-slate-600 hover:bg-slate-100">🎒 เช็คลิสต์ของใช้</button>
         </div>
     </nav>
 
@@ -952,6 +953,96 @@
             </div>
         </section>
 
+        <!-- TAB 7: PACKING CHECKLIST -->
+        <section id="tab-checklist" class="space-y-6 hidden">
+            <div class="bg-white p-6 rounded-2xl shadow-xs border border-slate-200 space-y-6">
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3">
+                    <h2 class="text-xl font-bold text-slate-800 flex items-center gap-2">
+                        <span>🎒</span> เช็คลิสต์ของใช้ส่วนตัว
+                    </h2>
+                    <div class="bg-teal-50 border border-teal-100 rounded-xl px-4 py-2 text-sm font-semibold text-teal-700 whitespace-nowrap">
+                        แพ็คแล้ว <span id="pack-count">0</span> / <span id="pack-total">0</span>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-600">ติ๊กถูกของที่แพ็คใส่กระเป๋าแล้ว ระบบจะจำสถานะไว้ให้อัตโนมัติ (บันทึกในเบราว์เซอร์นี้)</p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pack-checklist">
+
+                    <!-- Clothes -->
+                    <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200 space-y-2">
+                        <h3 class="font-bold text-teal-700 flex items-center gap-2 mb-2"><span>👕</span> เสื้อผ้า</h3>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-hat"> หมวก 1</label>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-glasses"> แว่น 1 + กล่องแว่น 1</label>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-longpants"> กางเกงขายาว 2</label>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-shortpants"> กางเกงขาสั้น 3</label>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-shirts"> เสื้อ 5</label>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-belt"> เข็มขัด</label>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-underwear"> กางเกงชั้นใน 4 ตัว</label>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-sneakers"> รองเท้าผ้าใบ 1</label>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-socks"> ถุงเท้า 2</label>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-jacket"> เสื้อกันหนาว</label>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-umbrella"> ร่ม</label>
+                    </div>
+
+                    <!-- Documents -->
+                    <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200 space-y-2">
+                        <h3 class="font-bold text-teal-700 flex items-center gap-2 mb-2"><span>📄</span> เอกสารสำคัญ</h3>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-idcard"> บัตรประชาชน</label>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-passport"> Passport</label>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-flightdoc"> เอกสารการบิน / รหัสเที่ยวบิน</label>
+                    </div>
+
+                    <!-- Bags -->
+                    <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200 space-y-2">
+                        <h3 class="font-bold text-teal-700 flex items-center gap-2 mb-2"><span>🧳</span> กระเป๋า</h3>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-luggage"> กระเป๋าเดินทาง (รหัส 5127)</label>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-pouch"> กระเป๋าพกพา (มือถือ+บัตรประชาชน+บัตรเครดิต, กระดาษซับมัน, สเปรย์ดับกลิ่นปาก, ลิปมัน)</label>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-aiabag"> ถุง AIA ผ้าร่ม</label>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-safetybag"> ถุงยางชีพ</label>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-toiletrybag"> ถุงใส่ของใช้ส่วนตัว</label>
+                    </div>
+
+                    <!-- Personal Items -->
+                    <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200 space-y-2">
+                        <h3 class="font-bold text-teal-700 flex items-center gap-2 mb-2"><span>🧴</span> ของใช้ส่วนตัว</h3>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-toothpaste"> ยาสีฟัน</label>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-toothbrush"> แปรงสีฟัน</label>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-floss"> ไหมขัดฟัน</label>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-facewash"> โฟมล้างหน้า</label>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-razor"> ที่โกนหนวด</label>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-shavecream"> น้ำยาโกนหนวด</label>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-oilblot"> กระดาษซับมัน</label>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-mouthspray"> สเปรย์ดับกลิ่นปาก</label>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-lipbalm"> ลิปมัน</label>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-inhaler"> ยาดม</label>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-headache"> ยาแก้ปวดหัว</label>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-sunscreen"> ครีมกันแดด</label>
+                    </div>
+
+                    <!-- Electronics -->
+                    <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200 space-y-2">
+                        <h3 class="font-bold text-teal-700 flex items-center gap-2 mb-2"><span>🔌</span> อุปกรณ์ไฟฟ้า</h3>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-powerbank"> Power bank</label>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-cable"> สายชาร์จ Type C</label>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-iphone"> iPhone</label>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-ipad"> iPad</label>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-camera"> Huawei (camera)</label>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-earphones"> หูฟัง Bluetooth</label>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-selfiestick"> ไม้เซลฟี่</label>
+                    </div>
+
+                    <!-- Roaming -->
+                    <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200 space-y-2">
+                        <h3 class="font-bold text-teal-700 flex items-center gap-2 mb-2"><span>📶</span> Roaming</h3>
+                        <label class="flex items-center gap-2 text-sm text-slate-700"><input type="checkbox" class="pack-item w-4 h-4 accent-teal-600" id="pack-roaming"> แพ็กเกจ "Go Travel" 249 บาท / 6GB / 7 วัน</label>
+                    </div>
+
+                </div>
+
+                <button onclick="resetPackChecklist()" class="text-xs text-slate-400 hover:text-rose-500 underline">รีเซ็ตเช็คลิสต์ทั้งหมด</button>
+            </div>
+        </section>
+
     </main>
 
     <!-- Image Zoom Modal -->
@@ -970,7 +1061,7 @@
     <script>
         function switchTab(tabId) {
             // Hide all sections
-            const tabs = ['overview', 'itinerary', 'budget', 'members', 'documents', 'tips'];
+            const tabs = ['overview', 'itinerary', 'budget', 'members', 'documents', 'tips', 'checklist'];
             tabs.forEach(t => {
                 const el = document.getElementById('tab-' + t);
                 if (el) el.classList.add('hidden');
@@ -1035,6 +1126,69 @@
         document.addEventListener('keydown', (e) => {
             if (e.key === 'Escape') closeImageModal();
         });
+
+        const PACK_STORAGE_KEY = 'laosPakseTripsPackChecklist';
+
+        function updatePackLabelStyle(checkbox) {
+            const label = checkbox.closest('label');
+            if (checkbox.checked) {
+                label.classList.add('line-through', 'text-slate-400');
+                label.classList.remove('text-slate-700');
+            } else {
+                label.classList.remove('line-through', 'text-slate-400');
+                label.classList.add('text-slate-700');
+            }
+        }
+
+        function updatePackCount() {
+            const items = document.querySelectorAll('.pack-item');
+            const checked = document.querySelectorAll('.pack-item:checked');
+            document.getElementById('pack-count').textContent = checked.length;
+            document.getElementById('pack-total').textContent = items.length;
+        }
+
+        function savePackState() {
+            const state = {};
+            document.querySelectorAll('.pack-item').forEach(item => {
+                state[item.id] = item.checked;
+            });
+            localStorage.setItem(PACK_STORAGE_KEY, JSON.stringify(state));
+        }
+
+        function loadPackState() {
+            const saved = localStorage.getItem(PACK_STORAGE_KEY);
+            if (!saved) return;
+            try {
+                const state = JSON.parse(saved);
+                document.querySelectorAll('.pack-item').forEach(item => {
+                    if (state[item.id]) {
+                        item.checked = true;
+                        updatePackLabelStyle(item);
+                    }
+                });
+            } catch (e) {}
+        }
+
+        function resetPackChecklist() {
+            if (!confirm('ล้างสถานะเช็คลิสต์ทั้งหมดใช่ไหม?')) return;
+            document.querySelectorAll('.pack-item').forEach(item => {
+                item.checked = false;
+                updatePackLabelStyle(item);
+            });
+            savePackState();
+            updatePackCount();
+        }
+
+        document.querySelectorAll('.pack-item').forEach(item => {
+            item.addEventListener('change', () => {
+                updatePackLabelStyle(item);
+                updatePackCount();
+                savePackState();
+            });
+        });
+
+        loadPackState();
+        updatePackCount();
     </script>
 </body>
 </html>
